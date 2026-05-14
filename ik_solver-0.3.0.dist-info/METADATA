@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: ik-solver
+Version: 0.3.0
+Summary: Inverse Kinematics Solver Python Package
+Home-page: UNKNOWN
+Author: Wang Wenhao
+Author-email: wangwenhao@agibot.com
+License: UNKNOWN
+Platform: UNKNOWN
+Requires-Dist: numpy
+
+UNKNOWN
+
